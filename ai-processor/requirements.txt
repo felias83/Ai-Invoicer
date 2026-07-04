@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+Pillow
+pydantic>=2.9.0
+google-genai
